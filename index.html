@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d0b08"><title>PJ TCG</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#0d0b08;color:#d6af62;font:18px sans-serif}</style></head><body><div id="c">Abrindo a PJ TCG…</div><script>
+/* v2 21/12: abre NA HORA com a última cópia e busca a nova por trás (vale na próxima abertura) */
+var E='https://script.google.com/macros/s/AKfycbw7WdoXbOcVaZ7Er-IK4cZyFkEMnK2Js2750XQnWenFUq31DVCwFcrPgMBLN6f7RxUw/exec';try{localStorage.setItem('pjPonte',E)}catch(e){}
+function poe(h){document.open();document.write(h);document.close()}function cp(){try{return localStorage.getItem('paginaApp')}catch(e){return null}}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');var v=cp(),k=new AbortController(),t=setTimeout(function(){k.abort()},v?30000:15000);
+var f=fetch(E+'?pagina=1&t='+Date.now(),{credential
