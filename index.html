@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#0d0b08"><title>PJ TCG</title><link rel=manifest href=manifest.json><link rel=icon href=icone-192.png><link rel=apple-touch-icon href=apple-touch-icon.png><body id=c style="margin:0;background:#0d0b08;color:#d6af62;font:18px sans-serif;text-align:center;padding-top:40vh">Abrindo a PJ TCG…<script>
+var E="https://script.google.com/macros/s/AKfycbw7WdoXbOcVaZ7Er-IK4cZyFkEMnK2Js2750XQnWenFUq31DVCwFcrPgMBLN6f7RxUw/exec",L=localStorage,v=L.paginaApp;L.pjPonte=E;if(navigator.serviceWorker)navigator.serviceWorker.register("sw.js");
+function p(h){document.open();document.write(h);document.close()}
+var f=fetch(E+"?pagina=1&t="+Date.now(),{credentials:"omit",cache:"no-store"}).then(function(r){return r.text()}).then(function(h){if(h.indexOf("id=\"pjtela\"")<0)throw 0;L.paginaApp=h;return h});
+if(v)p(v);else f.then(p).catch(function(){c.textContent="Sem internet agora. Feche e abra de novo."})
+</script>
